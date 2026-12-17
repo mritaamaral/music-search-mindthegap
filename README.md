@@ -1,4 +1,4 @@
-# 🎵 Music Search | MindTheGap
+# 🎵 Music Search | MindTheGap Google Sao Paulo 2026
 
 An interactive music playlist application developed with JavaScript in the open source p5.js, allowing users to add, remove, search, and select songs.
 
