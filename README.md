@@ -1,8 +1,6 @@
 # Music Search | MindTheGap 🎵
 
-**MindTheGap** is an interactive music search project designed to explore, organize, and connect people through music.
-
-The name represents the idea of bridging gaps through music — bringing different people and experiences together through a shared interest.
+This project is an interactive music search project designed to explore, organize, and connect people through music.
 
 ## About the Project
 
