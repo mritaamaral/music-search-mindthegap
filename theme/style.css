@@ -1,0 +1,55 @@
+body.themed {
+  background: transparent !important;
+}
+
+body.themed canvas {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: -1; 
+}
+
+body.themed input, body.themed button {
+  background-color: rgba(255, 255, 255, 0.25);
+  text-shadow: 0 1px 0px rgba(255, 255, 255, 0.6);
+  color: #4d3965; 
+  font-size: 14px;
+  font-weight: 600;
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.04) inset 0 1px 1px rgba(255, 255, 255, 0.4);
+  border-radius: 20px !important;
+  padding: 12px 20px !important;
+  font-size: 14px;
+  margin-bottom: 12px;
+  outline: none;
+  transition: background-color 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease;   
+}
+
+body.themed input::placeholder {
+  color: rgb(77, 57, 101);
+}
+
+body.themed input:focus {
+  background-color: rgba(255, 255, 255, 0.60) !important;
+  border-color: rgba(255, 255, 255, 0.80) !important;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.06);
+}
+
+body.themed button {
+  position: absolute;
+  z-index: 10;
+  cursor: pointer;
+}
+
+body.themed button:hover {
+  background-color: rgba(255, 255, 255, 0.45) !important;
+  border-color: rgba(255, 255, 255, 0.80) !important;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.08);
+  transform: translateY(-.3px);
+}
+
+body.themed button:active {
+  transform: translateY(0px);
+}
